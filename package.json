@@ -1,0 +1,59 @@
+{
+  "name": "@twitterapi_io/mcp-server",
+  "version": "0.2.1",
+  "mcpName": "io.github.twitterapi-io/twitterapi-mcp",
+  "description": "Official TwitterAPI.io MCP Server — Independent real-time X data API by twitterapi.io. Search tweets, profiles, followers, replies, and trends in Cursor, Claude Code, and Claude Desktop.",
+  "license": "MIT",
+  "author": "TwitterAPI.io",
+  "homepage": "https://twitterapi.io/twitter-mcp-server?utm_source=github_mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/twitterapi-io/twitterapi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/twitterapi-io/twitterapi-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "twitterapi",
+    "x-data-api",
+    "claude",
+    "claude-code",
+    "cursor",
+    "ai-agents",
+    "tweets-search"
+  ],
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "twitterapi-mcp": "build/index.js",
+    "twitterapi-io-mcp-server": "build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "tsc --watch",
+    "test": "npm run build && node --test test/server.test.mjs",
+    "inspect": "npx @modelcontextprotocol/inspector node build/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
