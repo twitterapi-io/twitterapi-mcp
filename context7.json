@@ -1,0 +1,8 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "TwitterAPI.io MCP Server",
+  "description": "Official TwitterAPI.io MCP Server — Independent real-time X data API by twitterapi.io ($0.15/1K tweets, Remote MCP & npx stdio).",
+  "excludeFolders": ["node_modules", "build", "dist", "test", "tests", ".github"],
+  "excludeFiles": ["CHANGELOG.md", "LICENSE"],
+  "includeExtensions": [".md", ".mdx"]
+}
