@@ -1,0 +1,19 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - twitterApiIoApiKey
+    properties:
+      twitterApiIoApiKey:
+        type: string
+        title: TwitterAPI.io API Key
+        description: "API key from https://twitterapi.io/?utm_source=github_mcp"
+        format: password
+  commandFunction:
+    |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@twitterapi_io/mcp-server'],
+      env: { TWITTERAPI_IO_API_KEY: config.twitterApiIoApiKey }
+    })

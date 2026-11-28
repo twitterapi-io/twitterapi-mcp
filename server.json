@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.twitterapi-io/twitterapi-mcp",
+  "description": "Official TwitterAPI.io MCP Server — Independent real-time X data API by twitterapi.io (search tweets, profiles, followers, replies, trends).",
+  "websiteUrl": "https://twitterapi.io/twitter-mcp-server?utm_source=github_mcp",
+  "repository": {
+    "url": "https://github.com/twitterapi-io/twitterapi-mcp",
+    "source": "github"
+  },
+  "version": "0.2.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.twitterapi.io/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@twitterapi_io/mcp-server",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TWITTERAPI_IO_API_KEY",
+          "description": "Your twitterapi.io API key from https://twitterapi.io/?utm_source=github_mcp",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
