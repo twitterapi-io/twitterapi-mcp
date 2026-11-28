@@ -1,0 +1,20 @@
+{
+  "name": "twitterapi-io",
+  "version": "0.2.1",
+  "description": "Read-only X (Twitter) data for Gemini CLI via the TwitterAPI.io MCP server: search tweets, user profiles, followers, replies, quotes, retweeters and trends.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "twitterapi-io": {
+      "command": "npx",
+      "args": ["-y", "@twitterapi_io/mcp-server"]
+    }
+  },
+  "settings": [
+    {
+      "name": "TwitterAPI.io API key",
+      "description": "Your API key from https://twitterapi.io (dashboard after sign-up).",
+      "envVar": "TWITTERAPI_IO_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

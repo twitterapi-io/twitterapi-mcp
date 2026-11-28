@@ -1,0 +1,39 @@
+{
+  "name": "twitterapi-io",
+  "displayName": "TwitterAPI.io",
+  "version": "0.2.1",
+  "description": "Read-only X (Twitter) data for Claude: search tweets, look up profiles, followers, replies, quotes, retweeters and trends through the TwitterAPI.io hosted MCP server.",
+  "author": {
+    "name": "TwitterAPI.io",
+    "email": "hello@twitterapi.io",
+    "url": "https://twitterapi.io"
+  },
+  "homepage": "https://twitterapi.io/twitter-mcp-server",
+  "repository": "https://github.com/twitterapi-io/twitterapi-mcp",
+  "license": "MIT",
+  "keywords": ["x", "twitter", "tweets", "social-listening", "research", "mcp"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://docs.twitterapi.io",
+  "supportUrl": "https://twitterapi.io/contact",
+  "privacyPolicyUrl": "https://twitterapi.io/privacy",
+  "termsOfServiceUrl": "https://twitterapi.io/terms",
+  "network": { "hosts": ["mcp.twitterapi.io"] },
+  "mcpServers": {
+    "twitterapi-io": {
+      "type": "http",
+      "url": "https://mcp.twitterapi.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "TwitterAPI.io API key",
+      "description": "Your API key from the TwitterAPI.io dashboard (https://twitterapi.io). Stored in secure storage.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

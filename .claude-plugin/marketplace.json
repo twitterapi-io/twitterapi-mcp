@@ -1,0 +1,15 @@
+{
+  "name": "twitterapi-io",
+  "owner": {
+    "name": "TwitterAPI.io",
+    "email": "hello@twitterapi.io"
+  },
+  "description": "TwitterAPI.io plugins for Claude: read-only X (Twitter) data through the hosted MCP server.",
+  "plugins": [
+    {
+      "name": "twitterapi-io",
+      "source": "./claude-plugin",
+      "description": "Read-only X (Twitter) data for Claude through the TwitterAPI.io hosted MCP server, plus an x-research skill."
+    }
+  ]
+}
