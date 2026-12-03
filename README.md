@@ -127,6 +127,11 @@ npm run build
 - [Full REST API Documentation](https://docs.twitterapi.io/?utm_source=github_mcp)
 - Support: `hello@twitterapi.io`
 
+## Related Repositories
+
+- [twitterapi-io/twitterapi-io](https://github.com/twitterapi-io/twitterapi-io): general-purpose agent skill, plus cURL / Python / TypeScript quick start examples
+- [twitterapi-io/x-research-skills](https://github.com/twitterapi-io/x-research-skills): task-focused skills for X research (advanced search, threads and replies, keyword monitoring and more)
+
 ## License
 
 MIT © 2026 TwitterAPI.io
